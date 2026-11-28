@@ -8,11 +8,11 @@
    "avatar": "https://avatars.steamstatic.com/7c8d18dd73c402f870a6b4fe3cb6f2fb4240a06b_full.jpg",
    "rank_tier": 43,
    "rank": "Archon 3",
-   "matches": 6990,
-   "ranked": 1543,
+   "matches": 6995,
+   "ranked": 1546,
    "parsed": 19,
    "exposed": true,
-   "last_match": 1795732898
+   "last_match": 1795904408
   },
   {
    "slug": "voditel",
@@ -22,11 +22,11 @@
    "avatar": "https://avatars.steamstatic.com/dcf04adfc2268bddb0eb45290b6528b747fe9b51_full.jpg",
    "rank_tier": 55,
    "rank": "Legend 5",
-   "matches": 3430,
+   "matches": 3432,
    "ranked": 1341,
    "parsed": 31,
    "exposed": true,
-   "last_match": 1795811734
+   "last_match": 1795892669
   },
   {
    "slug": "trf",
@@ -71,7 +71,7 @@
    "last_match": null
   }
  ],
- "updated": 1795887539,
- "requests": 98,
+ "updated": 1795909505,
+ "requests": 103,
  "errors": 0
 }
