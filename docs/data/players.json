@@ -8,11 +8,11 @@
    "avatar": "https://avatars.steamstatic.com/7c8d18dd73c402f870a6b4fe3cb6f2fb4240a06b_full.jpg",
    "rank_tier": 43,
    "rank": "Archon 3",
-   "matches": 6995,
-   "ranked": 1546,
-   "parsed": 19,
+   "matches": 6996,
+   "ranked": 1547,
+   "parsed": 23,
    "exposed": true,
-   "last_match": 1795904408
+   "last_match": 1795909378
   },
   {
    "slug": "voditel",
@@ -71,7 +71,7 @@
    "last_match": null
   }
  ],
- "updated": 1795909505,
- "requests": 103,
+ "updated": 1795937747,
+ "requests": 100,
  "errors": 0
 }
