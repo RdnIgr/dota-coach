@@ -22,11 +22,11 @@
    "avatar": "https://avatars.steamstatic.com/dcf04adfc2268bddb0eb45290b6528b747fe9b51_full.jpg",
    "rank_tier": 55,
    "rank": "Legend 5",
-   "matches": 3432,
-   "ranked": 1341,
+   "matches": 3435,
+   "ranked": 1344,
    "parsed": 31,
    "exposed": true,
-   "last_match": 1795892669
+   "last_match": 1795988708
   },
   {
    "slug": "trf",
@@ -36,11 +36,11 @@
    "avatar": "https://avatars.steamstatic.com/1b06b7f2f783f15c805eab0a7da76371e207457c_full.jpg",
    "rank_tier": 51,
    "rank": "Legend 1",
-   "matches": 3361,
-   "ranked": 291,
-   "parsed": 21,
+   "matches": 3365,
+   "ranked": 293,
+   "parsed": 23,
    "exposed": true,
-   "last_match": 1795732898
+   "last_match": 1795995604
   },
   {
    "slug": "hiv",
@@ -71,7 +71,7 @@
    "last_match": null
   }
  ],
- "updated": 1795975098,
- "requests": 98,
+ "updated": 1795998302,
+ "requests": 106,
  "errors": 0
 }
