@@ -24,7 +24,7 @@
    "rank": "Legend 5",
    "matches": 3435,
    "ranked": 1344,
-   "parsed": 31,
+   "parsed": 34,
    "exposed": true,
    "last_match": 1795988708
   },
@@ -36,11 +36,11 @@
    "avatar": "https://avatars.steamstatic.com/1b06b7f2f783f15c805eab0a7da76371e207457c_full.jpg",
    "rank_tier": 51,
    "rank": "Legend 1",
-   "matches": 3365,
+   "matches": 3366,
    "ranked": 293,
    "parsed": 23,
    "exposed": true,
-   "last_match": 1795995604
+   "last_match": 1795996853
   },
   {
    "slug": "hiv",
@@ -71,7 +71,7 @@
    "last_match": null
   }
  ],
- "updated": 1795998302,
- "requests": 106,
+ "updated": 1796046664,
+ "requests": 99,
  "errors": 0
 }
