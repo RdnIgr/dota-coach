@@ -6,13 +6,13 @@
    "steam_id64": "76561198059061430",
    "name": "cc1",
    "avatar": "https://avatars.steamstatic.com/7c8d18dd73c402f870a6b4fe3cb6f2fb4240a06b_full.jpg",
-   "rank_tier": 44,
-   "rank": "Archon 4",
-   "matches": 7005,
-   "ranked": 1555,
+   "rank_tier": 43,
+   "rank": "Archon 3",
+   "matches": 7008,
+   "ranked": 1557,
    "parsed": 31,
    "exposed": true,
-   "last_match": 1796768901
+   "last_match": 1796941211
   },
   {
    "slug": "voditel",
@@ -22,11 +22,11 @@
    "avatar": "https://avatars.steamstatic.com/dcf04adfc2268bddb0eb45290b6528b747fe9b51_full.jpg",
    "rank_tier": 55,
    "rank": "Legend 5",
-   "matches": 3447,
-   "ranked": 1352,
-   "parsed": 42,
+   "matches": 3450,
+   "ranked": 1354,
+   "parsed": 44,
    "exposed": true,
-   "last_match": 1796768901
+   "last_match": 1796941211
   },
   {
    "slug": "trf",
@@ -36,11 +36,11 @@
    "avatar": "https://avatars.steamstatic.com/1b06b7f2f783f15c805eab0a7da76371e207457c_full.jpg",
    "rank_tier": 51,
    "rank": "Legend 1",
-   "matches": 3378,
-   "ranked": 298,
-   "parsed": 28,
+   "matches": 3382,
+   "ranked": 300,
+   "parsed": 30,
    "exposed": true,
-   "last_match": 1796588618
+   "last_match": 1796941211
   },
   {
    "slug": "hiv",
@@ -71,7 +71,7 @@
    "last_match": null
   }
  ],
- "updated": 1796895979,
- "requests": 98,
+ "updated": 1796968757,
+ "requests": 107,
  "errors": 0
 }
