@@ -10,7 +10,7 @@
    "rank": "Archon 4",
    "matches": 7014,
    "ranked": 1561,
-   "parsed": 36,
+   "parsed": 37,
    "exposed": true,
    "last_match": 1797116658
   },
@@ -71,7 +71,7 @@
    "last_match": null
   }
  ],
- "updated": 1797141671,
- "requests": 109,
+ "updated": 1797198453,
+ "requests": 97,
  "errors": 0
 }
