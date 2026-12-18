@@ -48,8 +48,8 @@
    "steam_id64": "76561198140557657",
    "name": "HIV",
    "avatar": "https://avatars.steamstatic.com/a481c9e72d4cdabb208b9647eed1ddf3a7770616_full.jpg",
-   "rank_tier": 41,
-   "rank": "Archon 1",
+   "rank_tier": 42,
+   "rank": "Archon 2",
    "matches": 0,
    "ranked": 0,
    "parsed": 0,
@@ -71,7 +71,7 @@
    "last_match": null
   }
  ],
- "updated": 1797554490,
+ "updated": 1797587049,
  "requests": 96,
  "errors": 0
 }
