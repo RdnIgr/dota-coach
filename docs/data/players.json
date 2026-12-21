@@ -36,11 +36,11 @@
    "avatar": "https://avatars.steamstatic.com/1b06b7f2f783f15c805eab0a7da76371e207457c_full.jpg",
    "rank_tier": 52,
    "rank": "Legend 2",
-   "matches": 3390,
+   "matches": 3396,
    "ranked": 303,
    "parsed": 33,
    "exposed": true,
-   "last_match": 1797544665
+   "last_match": 1797807579
   },
   {
    "slug": "hiv",
@@ -71,7 +71,7 @@
    "last_match": null
   }
  ],
- "updated": 1797794668,
- "requests": 98,
+ "updated": 1797812829,
+ "requests": 96,
  "errors": 0
 }
